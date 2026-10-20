@@ -334,3 +334,5 @@ Bảng dưới đây liên kết kết quả khảo sát sơ bộ ($N=17$ phản
 * 📦 **Source Code Repository:** [Closy-Smart-Wardrobe-Intelligent-Outfit-Stylist](https://github.com/abc-Mobile-Group/Closy-Smart-Wardrobe-Intelligent-Outfit-Stylist)
 * 📋 **Project Board:** [https://github.com/orgs/abc-Mobile-Group/projects/1](https://github.com/orgs/abc-Mobile-Group/projects/1)
 * 🎨 **Figma Prototype:** [Xem thiết kế trên Figma](https://www.figma.com/design/275uX1MaT8FUdPYXBMhre6/Untitled?node-id=0-1&p=f&t=HdZvF3J60As1D3RJ-0)
+
+---
