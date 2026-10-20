@@ -216,7 +216,6 @@ Khoảng trống mà Closy lựa chọn là **giảm khoảng cách từ lúc b�
 
 ## 8. MVP Scope & Prioritization
 
-*(Phần này đã được hoàn thiện dựa trên quyết định ở Mục 6 và Traceability ở Mục 11)*
 
 ### 8.1. Phạm vi MVP (MoSCoW Prioritization)
 
