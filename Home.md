@@ -194,18 +194,8 @@ Khoảng trống mà Closy lựa chọn là **giảm khoảng cách từ lúc b�
 ## 7. Business Canvas
 
 ### 7.1. Business Model Canvas – 3x3
+<img width="3360" height="1880" alt="closy_business_canvas" src="https://github.com/user-attachments/assets/bca0b5a6-33eb-42be-b821-7c53ba31fb30" />
 
-| Khối | Nội dung chi tiết |
-| :--- | :--- |
-| **1. PROBLEM (Idea)** | • **Nghịch lý tủ đồ (Wardrobe Paradox):** Nhiều quần áo nhưng "không có gì để mặc", tốn nhiều thời gian chọn đồ.<br>• **"Bẫy" mua sắm cảm tính:** Không nắm quy tắc phối màu.<br>• **Hiệu ứng đồ cũ "lãng quên":** Rất nhiều quần áo chìm dưới đáy tủ. |
-| **2. SOLUTION (Idea)** | • **Đồng bộ phối màu tự động (Color Harmony Engine)** và gợi ý theo bối cảnh.<br>• **Thuật toán hồi sinh tủ quần áo.**<br>• **Onboarding "lười nhập liệu":** Nạp nhanh quần áo qua chụp ảnh, album, ảnh màn hình TMĐT (auto-crop) và kho mẫu. |
-| **3. VALUE (Idea)** | • Gợi ý tức thì set đồ chuẩn màu, đúng bối cảnh.<br>• Giúp người dùng mặc đẹp, tự tin mà không tốn công suy nghĩ hay mua sắm lãng phí.<br>• Tối đa hóa giá trị tủ đồ cũ. |
-| **4. ADVANTAGE (Sell)** | • Thuật toán phối màu tự động và cá nhân hóa theo phong cách thời trang cá nhân.<br>• Rào cản nhập liệu cực thấp nhờ AI (Background Removal) và Capsule mẫu.<br>• Tối ưu hóa điều kiện thực tế (thời tiết, bản địa, bối cảnh, ưu tiên đồ cũ). |
-| **5. CUSTOMER / USER (Sell)** | • Học sinh, sinh viên và người đi làm trẻ tuổi (18–26 tuổi).<br>• Người sở hữu nhiều quần áo, muốn ăn mặc có gu.<br>• Người bận rộn muốn tiết kiệm thời gian chuẩn bị trang phục. |
-| **6. METRICS (Sell)** | • Tỷ lệ Onboarding thành công.<br>• Lượt tải app và tỷ lệ người dùng hoạt động (DAU/MAU).<br>• Số lượt bấm "Xác nhận mặc" (chốt set đồ).<br>• Tỷ lệ giữ chân người dùng (Retention Rate). |
-| **7. CHANNELS (Business Model)** | • Các cộng đồng sinh viên, hội nhóm Gen Z trên mạng xã hội.<br>• Micro-influencers (Review/Styling) trên TikTok và Instagram.<br>• Tối ưu hóa cửa hàng ứng dụng (ASO). |
-| **8. COSTS (Business Model)** | • Chi phí lưu trữ Cloud (ảnh đồ, cơ sở dữ liệu tủ đồ).<br>• Chi phí API bên thứ ba (dự báo thời tiết, tự động gỡ nền ảnh).<br>• Chi phí thiết kế UI/UX và phát triển ứng dụng.<br>• Chi phí Marketing và vận hành hệ thống. |
-| **9. REVENUE (Business Model)** | • **Gói Premium (Freemium):** Mở rộng dung lượng tủ đồ số, thêm các tag bối cảnh nâng cao.<br>• **Affiliate Marketing:** Gợi ý mua thêm phụ kiện từ sàn TMĐT.<br>• **Quảng cáo** và hợp tác thương hiệu thời trang nội địa. |
 
 ### 7.2. Giả định cần kiểm chứng trên Canvas
 * **Khối có độ bất định cao nhất:** `Solution` (Onboarding "lười nhập liệu"), đo bằng chỉ số `Tỷ lệ Onboarding thành công` trong khối `Metrics`.
