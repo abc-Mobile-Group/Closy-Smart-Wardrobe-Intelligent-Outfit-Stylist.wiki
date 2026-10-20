@@ -194,8 +194,7 @@ Khoảng trống mà Closy lựa chọn là **giảm khoảng cách từ lúc b�
 ## 7. Business Canvas
 
 ### 7.1. Business Model Canvas – 3x3
-<img width="3360" height="1880" alt="closy_business_canvas" src="https://github.com/user-attachments/assets/bca0b5a6-33eb-42be-b821-7c53ba31fb30" />
-
+<img src="https://github.com/user-attachments/assets/bca0b5a6-33eb-42be-b821-7c53ba31fb30" width="100%" alt="Closy Business Canvas">
 
 ### 7.2. Giả định cần kiểm chứng trên Canvas
 * **Khối có độ bất định cao nhất:** `Solution` (Onboarding "lười nhập liệu"), đo bằng chỉ số `Tỷ lệ Onboarding thành công` trong khối `Metrics`.
