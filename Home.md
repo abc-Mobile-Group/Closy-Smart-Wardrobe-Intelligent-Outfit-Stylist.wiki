@@ -493,7 +493,7 @@ Mỗi hàng là một card trên Project Board, gắn nhãn `assignment-2` và n
 | Code: banner "Dùng ảnh gốc" (R1) | US01 | Backlog (tùy chọn) |
 | Code: ẩn thời tiết khi không có GPS (O1) và màn giải thích quyền vị trí (P3) | US02 | Backlog (tùy chọn) |
 | Code: màn Cài đặt & xóa dữ liệu (US07) | US07 | Backlog (tùy chọn) |
-| Usability Testing Report | A2, A3 | In progress |
+| Usability Testing Report | A2, A3 · [Xem báo cáo](https://github.com/abc-Mobile-Group/Closy-Smart-Wardrobe-Intelligent-Outfit-Stylist/wiki/Usability-Testing-Report) | Done |
 
 ---
 
@@ -512,8 +512,9 @@ Mỗi hàng là một card trên Project Board, gắn nhãn `assignment-2` và n
 * 💻 **GitHub Organization:** [https://github.com/abc-Mobile-Group](https://github.com/abc-Mobile-Group)
 * 📦 **Source Code Repository:** [[Closy-Smart-Wardrobe-Intelligent-Outfit-Stylist](https://github.com/abc-Mobile-Group/Closy-Smart-Wardrobe-Intelligent-Outfit-Stylist)](https://github.com/abc-Mobile-Group/Closy-Smart-Wardrobe-Intelligent-Outfit-Stylist)
 * 📋 **Project Board:** [https://github.com/orgs/abc-Mobile-Group/projects/1](https://github.com/orgs/abc-Mobile-Group/projects/1)
-* 🎨 **Figma Prototype:** [[Xem thiết kế trên Figma](https://www.figma.com/design/275uX1MaT8FUdPYXBMhre6/Untitled?node-id=0-1&p=f&t=HdZvF3J60As1D3RJ-0)](https://www.figma.com/design/275uX1MaT8FUdPYXBMhre6/Untitled?node-id=0-1&p=f&t=HdZvF3J60As1D3RJ-0)
-* 🖼️ **Behance Case Study:** *[ĐIỀN liên kết khi xuất bản]*
+* 🎨 **Figma Prototype:** [Xem Interactive Prototype trên Figma](https://www.figma.com/proto/275uX1MaT8FUdPYXBMhre6/Untitled?node-id=2-5833&starting-point-node-id=2%3A5833) · [File thiết kế Figma](https://www.figma.com/design/275uX1MaT8FUdPYXBMhre6/Untitled?node-id=0-1)
+* 🧪 **Usability Testing Report (Mục 5):** [Usability Testing Report (Wiki)](https://github.com/abc-Mobile-Group/Closy-Smart-Wardrobe-Intelligent-Outfit-Stylist/wiki/Usability-Testing-Report)
+* 🖼️ **Behance Case Study (Mục 6):** [Closy — Smart Wardrobe & Intelligent Outfit Stylist (Behance)](https://www.behance.net/gallery/258882835/Closy-Smart-Wardrobe-Intelligent-Outfit-Stylist)
 * 🌐 **Landing Page:** *[ĐIỀN liên kết khi triển khai]*
 
 ---
