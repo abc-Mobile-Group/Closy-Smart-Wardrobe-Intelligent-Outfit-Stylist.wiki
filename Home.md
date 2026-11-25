@@ -15,16 +15,6 @@ STT | Họ và tên | MSSV | Vai trò
 3 | Phan Trần Trung Nam | 2312184 | Thành viên
 4 | Lê Quốc Thái | 2313097 | Thành viên
 
-
-<h3>14.5. Cam kết</h3>
-<p>Nhóm chịu trách nhiệm về toàn bộ nội dung nộp. Đầu ra của AI đã được thành viên đọc, kiểm tra và chỉnh sửa trước khi sử dụng.</p>
-<p>Xác nhận từng thành viên: <strong>[ĐIỀN 4 tên + ngày]</strong></p></body></html># 👗 Closy — Smart Wardrobe & Intelligent Outfit Stylist
-
-> **Môn học:** Phát triển Ứng dụng Di động – CO3043 (Trường Đại học Bách Khoa – ĐHQG TP.HCM)
-> **Giai đoạn:** Assignment 2 – Product Refinement, UI/UX Design & Prototype *(cập nhật từ Assignment 1 – Product Discovery & Foundation)*
-> **Tổ / Nhóm:** Tổ L01 – Nhóm L01 abc
-> **Thời gian:** Tháng 11/2026
-
 ---
 
 ## 👥 Thành viên nhóm
@@ -54,8 +44,6 @@ STT | Họ và tên | MSSV | Vai trò
 12. [[References & Project Entry Links](https://github.com/abc-Mobile-Group/Closy-Smart-Wardrobe-Intelligent-Outfit-Stylist/wiki/Home/_edit#12-references--project-entry-links)](#12-references--project-entry-links)
 13. [[Changelog so với Assignment 1](https://github.com/abc-Mobile-Group/Closy-Smart-Wardrobe-Intelligent-Outfit-Stylist/wiki/Home/_edit#13-changelog-so-v%E1%BB%9Bi-assignment-1)](#13-changelog-so-với-assignment-1)
 14. [[AI Disclosure](https://github.com/abc-Mobile-Group/Closy-Smart-Wardrobe-Intelligent-Outfit-Stylist/wiki/Home/_edit#14-ai-disclosure)](#14-ai-disclosure)
-
-> **Những mục thay đổi so với Assignment 1:** 1 (làm rõ Problem, Target Users, thêm UVP và phản hồi giảng viên), 6 (thêm 6.2 kết quả triển khai), 8 (thêm 8.3 trạng thái triển khai), 9, 10, 11 (thêm 11.3 GitHub Project), và hai mục mới 13, 14. Các mục 2, 3, 4, 5, 7, 12 giữ nguyên nội dung nghiên cứu.
 
 ---
 
