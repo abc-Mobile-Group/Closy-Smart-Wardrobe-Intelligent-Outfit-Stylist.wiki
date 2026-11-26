@@ -17,16 +17,6 @@ STT | Họ và tên | MSSV | Vai trò
 
 ---
 
-## 👥 Thành viên nhóm
-
-| STT | Họ và tên | MSSV | Vai trò |
-| :-: | :--- | :---: | :--- |
-| 1 | **Lê Thanh Huy** | 2311159 | Nhóm trưởng |
-| 2 | **Nguyễn Bá Nam** | 2312167 | Thành viên |
-| 3 | **Phan Trần Trung Nam** | 2312184 | Thành viên |
-| 4 | **Lê Quốc Thái** | 2313097 | Thành viên |
-
----
 
 ## 📑 Mục lục Wiki
 
@@ -113,9 +103,9 @@ Chuỗi giá trị của Closy:
 
 | # | Góp ý (Assignment 1) | Cách xử lý ở Assignment 2 | Vị trí trong tài liệu |
 | :-: | :--- | :--- | :--- |
-| 1 | **[ĐIỀN góp ý 1 của giảng viên]** | **[ĐIỀN]** | **[ĐIỀN]** |
-| 2 | **[ĐIỀN góp ý 2 của giảng viên]** | **[ĐIỀN]** | **[ĐIỀN]** |
-| 3 | **[ĐIỀN góp ý khác (nếu có)]** | **[ĐIỀN]** | **[ĐIỀN]** |
+| 1 | **Tập trung vào MVP: GỢi ý đồ nhanh là đủ** | **Đặt ưu tiên cao nhất ( MUST )** | **Mục 8.1** |
+| 2 | **Bỏ tính năng e-commerce** | **Đẩy và loại trừ ra khỏi hàng ưu tiên** | **Mục 8.1** |
+| 3 | **Góp ý khác: Không** | **[ĐIỀN]** | **[ĐIỀN]** |
 | 4 | *Tự rà soát:* Problem/Target Users chưa nêu rõ thiết bị và mối quan tâm dữ liệu | Bổ sung Android làm nền tảng cam kết, thêm hàng "Mối quan tâm về dữ liệu" | Mục 1.2 |
 | 5 | *Tự rà soát:* Chưa có tuyên bố giá trị khác biệt | Thêm UVP và bảng đối chiếu với giải pháp hiện có | Mục 1.6 |
 | 6 | *Tự rà soát:* Tài liệu lệch với sản phẩm và thiết kế (thiếu đăng nhập, lịch sử, cài đặt; phạm vi MVP chưa phản ánh phần đã làm) | Cập nhật MVP, User Stories, User Flows; thêm Changelog và bảng trạng thái triển khai | Mục 6.2, 8, 9, 10, 13 |
