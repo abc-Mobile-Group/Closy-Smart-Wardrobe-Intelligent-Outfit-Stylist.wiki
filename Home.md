@@ -105,7 +105,7 @@ Chuỗi giá trị của Closy:
 | :-: | :--- | :--- | :--- |
 | 1 | **Tập trung vào MVP: GỢi ý đồ nhanh là đủ** | **Đặt ưu tiên cao nhất ( MUST )** | **Mục 8.1** |
 | 2 | **Bỏ tính năng e-commerce** | **Đẩy và loại trừ ra khỏi hàng ưu tiên** | **Mục 8.1** |
-| 3 | **Góp ý khác: Không** | **[ĐIỀN]** | **[ĐIỀN]** |
+| 3 | **Góp ý khác: Không** |  |  |
 | 4 | *Tự rà soát:* Problem/Target Users chưa nêu rõ thiết bị và mối quan tâm dữ liệu | Bổ sung Android làm nền tảng cam kết, thêm hàng "Mối quan tâm về dữ liệu" | Mục 1.2 |
 | 5 | *Tự rà soát:* Chưa có tuyên bố giá trị khác biệt | Thêm UVP và bảng đối chiếu với giải pháp hiện có | Mục 1.6 |
 | 6 | *Tự rà soát:* Tài liệu lệch với sản phẩm và thiết kế (thiếu đăng nhập, lịch sử, cài đặt; phạm vi MVP chưa phản ánh phần đã làm) | Cập nhật MVP, User Stories, User Flows; thêm Changelog và bảng trạng thái triển khai | Mục 6.2, 8, 9, 10, 13 |
