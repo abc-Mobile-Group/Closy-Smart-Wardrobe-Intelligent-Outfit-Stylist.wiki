@@ -493,7 +493,7 @@ Mỗi hàng là một card trên Project Board, gắn nhãn `assignment-2` và n
 * 🎨 **Figma Prototype:** [Xem Interactive Prototype trên Figma](https://www.figma.com/proto/275uX1MaT8FUdPYXBMhre6/Untitled?node-id=2-5833&starting-point-node-id=2%3A5833) · [File thiết kế Figma](https://www.figma.com/design/275uX1MaT8FUdPYXBMhre6/Untitled?node-id=0-1)
 * 🧪 **Usability Testing Report:** [Usability Testing Report (Wiki)](https://github.com/abc-Mobile-Group/Closy-Smart-Wardrobe-Intelligent-Outfit-Stylist/wiki/Usability-Testing-Report)
 * 🖼️ **Behance Case Study:** [Closy — Smart Wardrobe & Intelligent Outfit Stylist (Behance)](https://www.behance.net/gallery/258882835/Closy-Smart-Wardrobe-Intelligent-Outfit-Stylist)
-* 🌐 **Landing Page:** *[ĐIỀN liên kết khi triển khai]*
+* 🌐 **Landing Page:** *(https://abc-mobile-group.github.io/Closy-Smart-Wardrobe-Intelligent-Outfit-Stylist/)*
 
 ---
 
