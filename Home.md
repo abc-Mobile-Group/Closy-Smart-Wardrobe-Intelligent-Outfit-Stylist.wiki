@@ -540,20 +540,21 @@ Mỗi thành viên một hàng cho từng công cụ đã dùng (thêm hàng n�
 
 | Thành viên | Công cụ | Mục đích | Phần liên quan |
 | :--- | :--- | :--- | :--- |
-| Lê Thanh Huy | **[ĐIỀN công cụ hoặc "Không sử dụng"]** | **[ĐIỀN]** | **[ĐIỀN]** |
-| Nguyễn Bá Nam | **[ĐIỀN]** | **[ĐIỀN]** | **[ĐIỀN]** |
-| Phan Trần Trung Nam | **[ĐIỀN]** | **[ĐIỀN]** | **[ĐIỀN]** |
-| Lê Quốc Thái | **[ĐIỀN]** | **[ĐIỀN]** | **[ĐIỀN]** |
-
+| Lê Thanh Huy | Gemini | Hỗ trợ rà soát cấu trúc tài liệu, hoàn thiện nội dung Wiki, đối chiếu tính nhất quán giữa các mục | Tài liệu Wiki Assignment 2 (các mục tổng hợp, rà soát chỗ trống) |
+| Nguyễn Bá Nam | Claude | Hỗ trợ viết nháp, rà soát lỗi cú pháp và gợi ý hướng xử lý bug trong quá trình phát triển | Mã nguồn client, luồng nhập liệu & chỉnh sửa tủ đồ |
+| Phan Trần Trung Nam | Claude | Hỗ trợ đọc hiểu luồng, tối ưu cấu trúc component và viết test cases cơ bản | Giao diện gợi ý phối đồ, Lock/Swap & test |
+| Lê Quốc Thái | Claude | Hỗ trợ kiểm tra API integration, format tài liệu kỹ thuật và debug lỗi phía server | Dịch vụ tách nền, xác thực & API |
 *Ví dụ cách ghi (sửa theo thực tế): "Claude (Anthropic) — hỗ trợ viết, rà soát và sửa mã nguồn, viết test tự động, soạn bản nháp tài liệu Wiki — mã nguồn client/server, test, một phần tài liệu".*
 
 ### 14.2. Cách nhóm kiểm chứng đầu ra của AI
 * Chạy kiểm tra tự động: client (`tsc`, Jest), server (pytest), chạy trong CI của repository.
-* Thành viên đọc lại, chạy thử trên thiết bị và chỉnh sửa trước khi đưa vào sản phẩm hoặc tài liệu. **[ĐIỀN: ai kiểm, kiểm thế nào]**
-* Số liệu nghiên cứu (khảo sát, phỏng vấn) do nhóm tự thu thập và tổng hợp. **[ĐIỀN: xác nhận không dùng AI để tạo số liệu]**
+* Thành viên đọc lại, chạy thử trên thiết bị và chỉnh sửa trước khi đưa vào sản phẩm hoặc tài liệu. 
+* Số liệu nghiên cứu (khảo sát, phỏng vấn) do nhóm tự thu thập và tổng hợp.
 
 ### 14.3. Phần do thành viên tự thực hiện, không dùng AI
-**[ĐIỀN: ví dụ nghiên cứu người dùng, thiết kế Figma, kiểm thử với người dùng, Behance...]**
+- Thu thập phản hồi khảo sát định lượng, phỏng vấn khám phá và tổng hợp bảng số liệu gốc từ người tham gia.
+- Tổ chức phiên chạy thử nghiệm người dùng (Usability Testing), ghi nhận quan sát trực tiếp và điểm vướng trên thiết bị thật.
+- Dựng cấu trúc luồng, kiểm tra khớp frame trên Figma và biên tập/trình bày Behance case study theo định hướng của nhóm.
 
 ### 14.4. AI nằm bên trong sản phẩm (không phải công cụ làm bài)
 | Thành phần | Mục đích | Nơi chạy |
@@ -566,4 +567,3 @@ Mỗi thành viên một hàng cho từng công cụ đã dùng (thêm hàng n�
 ### 14.5. Cam kết
 Nhóm chịu trách nhiệm về toàn bộ nội dung nộp. Đầu ra của AI đã được thành viên đọc, kiểm tra và chỉnh sửa trước khi sử dụng.
 
-Xác nhận từng thành viên: **[ĐIỀN 4 tên + ngày]**
