@@ -567,3 +567,5 @@ Mỗi thành viên một hàng cho từng công cụ đã dùng (thêm hàng n�
 ### 14.5. Cam kết
 Nhóm chịu trách nhiệm về toàn bộ nội dung nộp. Đầu ra của AI đã được thành viên đọc, kiểm tra và chỉnh sửa trước khi sử dụng.
 
+
+
